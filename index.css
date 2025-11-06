@@ -1,0 +1,187 @@
+/* ===== VARIÁVEIS DE CORES ===== */
+:root {
+    --texto-principal: #0f172a;
+    --texto-secundario: #1e293b;
+    --fundo-principal: #e2e8f0;
+    --fundo-secundario: #94a3b8;
+    --cor-acao: #38bdf8;
+    --cor-enfase: #14b8a6;
+    --cor-alerta: #facc15;
+    --cor-erro: #ef4444;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url("teste\ pi.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: flex-end; /* 🔹 empurra o conteúdo para a direita */
+    align-items: center;
+    position: relative;
+}
+
+/* ===== FORM SIDE ===== */
+.form-side {
+    width: 30%; /* 🔹 ocupa 30% da tela */
+    min-width: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    position: relative;
+    z-index: 2;
+    height: 100vh;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+    background: linear-gradient(
+        180deg,
+        rgba(15, 23, 42, 0.8) 25%,
+        rgba(56, 189, 248, 0.6) 50%,
+        rgba(20, 184, 166, 0.5) 75%,
+        rgba(226, 232, 240, 0.4) 100%
+    );
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    width: 90%;
+    max-width: 380px;
+    backdrop-filter: blur(12px);
+}
+
+
+/* ===== TEXTO ===== */
+h2{
+    text-align: center;
+    color: var(--fundo-principal);
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* ===== CAMPOS ===== */
+.container input[type="text"],
+.container input[type="email"],
+.container input[type="password"],
+.container input[type="date"],
+.container input[type="tel"] {
+    transition: 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* hover/focus moderno */
+.container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid rgba(15, 23, 42, 0.3);
+    border-radius: 4px; /* menor para não deformar a linha inferior */
+    font-size: 16px;
+    color: var(--texto-principal);
+    background-color: rgba(255, 255, 255, 0.6);
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.container input:hover,
+.container input:focus {
+    border-bottom: 2px solid var(--cor-acao);
+    box-shadow: 0 2px 8px rgba(56, 189, 248, 0.4);
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.container input::placeholder {
+    color: rgba(15, 23, 42, 0.5);
+    transition: color 0.3s ease;
+}
+
+.container input:focus::placeholder {
+    color: rgba(15, 23, 42, 0.3);
+}
+
+/* ===== BOTÃO ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-acao);
+    color: var(--fundo-principal);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--cor-enfase);
+    box-shadow: 0 0 12px rgba(20, 184, 166, 0.5);
+    transform: scale(1.02);
+}
+
+
+/* ===== LINKS ===== */
+.login-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-link a {
+    color: var(--cor-acao);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-link a:hover {
+    color: var(--cor-enfase);
+}
+
+/* ===== MENSAGENS ===== */
+.mensagem {
+    text-align: center;
+    margin-top: 10px;
+    color: var(--cor-erro);
+    font-weight: bold;
+}
+
+p{
+    color: var(--texto-principal);
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 900px) {
+    body {
+        justify-content: center;
+    }
+
+    .form-side {
+        width: 100%;
+        height: auto;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    body::before {
+        background: rgba(0, 0, 0, 0.6);
+    }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <div class="layout">
+        <div class="image-side"></div>
+        <div class="form-side">
+            <div class="container">
+                <h2>Cadastro</h2>
+                <form id="cadastroForm">
+                    <input type="text" id="nome" placeholder="Nome completo" required>
+                    <input type="text" id="cpf" placeholder="CPF" required>
+                    <input type="date" id="dataNascimento" required>
+                    <input type="text" id="endereco" placeholder="Endereço" required>
+                    <input type="text" id="cep" placeholder="CEP (00000-000)" maxlength="9" required>
+                    <input type="tel" id="telefone" placeholder="Telefone (00) 00000-0000" maxlength="15" required>
+                    <input type="email" id="email" placeholder="E-mail" required>
+                    <input type="password" id="senha" placeholder="Senha" required>
+                    <input type="password" id="confirmarSenha" placeholder="Confirmar senha" required>
+                    <button type="submit">Cadastrar</button>
+                    <p class="mensagem" id="mensagemErro"></p>
+                </form>
+                <div class="login-link">
+                    <p>Já tem conta? <a href="#">Faça login</a></p>
+                </div>
+                
+            </div>
+            
+        </div>
+        
+    </div>
+
+
+    <script src="index.js" defer></script>
+</body>
+</html>
